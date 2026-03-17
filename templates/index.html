@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Manim Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎬 AI Manim Generator</h1>
+
+        <input type="text" id="topic" placeholder="Enter topic..." />
+
+        <button onclick="generateVideo()">Generate Video</button>
+
+        <p id="status"></p>
+
+        <div id="loader" class="loader hidden"></div>
+
+        <video id="videoPlayer" controls></video>
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
